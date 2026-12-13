@@ -48,10 +48,3 @@ AutoFlow AI is an intelligent workflow automation platform that uses Agentic AI 
 
 An intelligent multi-agent automation platform capable of planning, executing, and managing complex workflows using Agentic AI.
 
-## 📌 Project Status
-
-🚧 Planned — Development will begin soon.
-
----
-
-**Developed as part of an AI & Data Science Project Portfolio.**
